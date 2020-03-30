@@ -1,0 +1,2 @@
+Welcome to the RuoYi wiki!
+![](https://camo.githubusercontent.com/279b0cedf0e4757d11ef7efeff3f9ec5a6593a67/687474703a2f2f6f73732e65676c70742e636f6d2f6c69756c692f726f636b65746d712d6f70732e6a7067)
